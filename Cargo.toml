@@ -1,0 +1,30 @@
+[package]
+name = "numstore-rs"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Rust bindings for Numstore, an embedded ACID database for arrays"
+repository = "https://github.com/NumstoreDB/numstore-rs"
+links = "numstore"
+
+# The numstore submodule ships in the package so build.rs can build
+# libnumstore. Leave out the parts of it the library build doesn't read.
+exclude = [
+    "numstore/.github",
+    "numstore/apps",
+    "numstore/bindings/java",
+    "numstore/bindings/python",
+    "numstore/bindings/rust",
+    "numstore/docs",
+    "numstore/samples",
+    "numstore/target",
+    "numstore/build",
+]
+
+[lib]
+name = "numstore_rs"
+crate-type = ["staticlib", "rlib"]
+
+[build-dependencies]
+bindgen = "0.71.0"
+cmake = "0.1"

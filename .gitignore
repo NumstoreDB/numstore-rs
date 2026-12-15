@@ -1,0 +1,20 @@
+# Build output
+target/
+build/
+
+# Databases the tests and examples open by bare name in the working directory
+*.db
+*.nsdb
+*.wal
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Claude Code local files
+.claude/settings.local.json
+.claude/*.local.*
+CLAUDE.local.md
